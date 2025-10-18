@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile Card</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>         
+<body>
+    <article id="profile_wrapper" data-testid="test-profile-card">
+        <figure>
+            <img src="user.jpg" alt="" class="user_photo">
+            <!-- <img src="https://scontent.fphc2-1.fna.fbcdn.net/v/t39.30808-6/557272290_2262191120909488_1723978010077786585_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeE2IyN8YhbZ4DkDs-pNRAdvWhe5drzY8GtaF7l2vNjwa4e4T7sa4AIvKlVdVtsfLenPj2LnkEDuUEAtas7p_nPP&_nc_ohc=uMVbN9ueoAAQ7kNvwGVfWQ7&_nc_oc=AdkgYooNALWZIn7E8eny2b5rLXfkiOVGrZu9CbOyHFXk9KsfIkKSdoYTyDFsSgyB7Ps&_nc_zt=23&_nc_ht=scontent.fphc2-1.fna&_nc_gid=enlq7fdlcrfCpA3MAjl6mg&oh=00_AfdBm8vwaHIxY2NdfZOAOkSJMW2IwHqKZgmXoU5MpXUnXA&oe=68F982EA" alt="profile_pic" class="user_photo" data-testid="test-user-avatar" loading="lazy"> -->
+        </figure>
+        <div class="user_info">
+            <div class="profile_data">
+                <h2 data-testid="test-user-name">Darlington Nwanne <i class="fa-regular fa-circle-check"></i></h2>
+                <p data-testid="test-user-bio">A Frontend Developer focused on building intuitive user experiences. Currently pursuing a degree in Computer Science. Open for work and collaborations</p>
+            </div>
+            <div class="likes_and_dislikes">
+                <section>
+                    <h3>My Hobbies</h3>
+                    <ul data-testid="test-user-hobbies">
+                        <li>Singing</li>
+                        <li>Football</li>
+                        <li>Volleyball</li>
+                        <li>Anime</li>
+                    </ul>
+                </section>
+                
+                <section>
+                    <h3>Dislikes</h3>
+                    <ul class="dislikes" data-testid="test-user-dislikes">
+                        <li>Fighting</li>
+                        <li>Untidiness</li>
+                        <li>Eating too loud</li>
+                        <li>Gossip</li>
+                    </ul>
+                </section>
+            </div>
+            <nav>
+                <h4>Catch up with me:</h4>
+                <ul class="social_links" data-testid="test-user-social-links">
+                    <li data-testid="test-user-social-facebook"><a target="_blank" href="#" rel="noopener noreferrer" tabindex="0"><i class="fa-brands fa-facebook"></i>Facebook</a></li>
+                    <li data-testid="test-user-social-instagram"><a target="_blank" href="#" rel="noopener noreferrer" tabindex="0"><i class="fa-brands fa-instagram"></i>Instagram</a></li>
+                    <li data-testid="test-user-social-twitter"><a target="_blank" href="#" rel="noopener noreferrer" tabindex="0"><i class="fa-brands fa-twitter"></i>Twitter</a></li>
+                    <li data-testid="test-user-social-linkedin"><a target="_blank" href="#" rel="noopener noreferrer" tabindex="0"><i class="fa-brands fa-linkedin"></i>LinkedIn</a></li>
+                </ul>
+            </nav>
+        </div>
+
+    </article>
+    <script src="script.js"></script>
+</body>
+</html>  
