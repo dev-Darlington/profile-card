@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <main id="contact_wrapper" data-testid="test-contact-page">
+        <h2>Contact Us</h2>
+        <form id="contact_form" novalidate>
+            <div class="form_group">
+                <label for="full_name">Full Name:</label>
+                <input type="text" id="full_name" name="full_name" data-testid="test-contact-name" aria-describedby="error_full_name" required />
+                <span class="error_message" id="error_full_name" data-testid="test-contact-error-full_name"></span>
+            </div>
+            <div class="form_group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" data-testid="test-contact-email" aria-describedby="error_email" required />
+                <span class="error_message" id="error_email" data-testid="test-contact-error-email"></span>
+            </div>
+            <div class="form_group">
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" name="subject" data-testid="test-contact-subject" aria-describedby="error_subject" required />
+                <span class="error_message" id="error_subject" data-testid="test-contact-error-subject"></span>
+            </div>
+            <div class="form_group">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" data-testid="test-contact-message" aria-describedby="error_message" minlength="10" required></textarea>
+                <span class="error_message" id="error_message" data-testid="test-contact-error-message"></span>
+            </div>
+            <button type="submit" data-testid="test-contact-submit">Submit</button>
+            <div class="success_message" id="success_message" data-testid="test-contact-success"></div>
+        </form>
+    </main>
+</body>
+</html>

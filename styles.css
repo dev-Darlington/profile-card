@@ -8,7 +8,40 @@
     list-style-type: none;
 }
 body {
-    background-color: rgb(250, 250, 250);
+    background-color: #fff;
+}
+#navbar {
+    width: full;
+    padding: 1rem 2rem;
+    display: flex;
+    background-color: #957465;
+    align-items: center;
+    justify-content: flex-end;
+}
+.logo-text {
+    flex-grow: 1;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+#navbar ul {
+    display: flex;
+    gap: 20px;
+}
+.nav_item{
+    font-weight: 600;
+    text-transform: capitalize;
+    list-style-type: none;
+}
+.nav_item a{
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-decoration-skip: 2px;
+    text-decoration-line: underline;
+    padding-bottom: 10px;
+    color: #fff;
+    text-underline-offset: 4px;
 }
 a {
     text-decoration: none;
